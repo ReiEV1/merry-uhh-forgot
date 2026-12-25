@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>xmas monkeys</title>
+<meta property="og:title" content="xmas monkeys">
+<meta property="og:description" content="come scribble on the wall">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reiev1.github.io/merry-uhh-forgot/">
+<meta property="og:image" content="https://reiev1.github.io/merry-uhh-forgot/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--sky:#eef2ee;--box:#fff;--ink:#10251d;--pop:#c92a3c}
@@ -64,6 +70,11 @@ button:active{transform:scale(.95)}
 #next{text-align:center}
 #refresh,#boss{display:block;margin:24px auto 0;background:transparent}
 @media(prefers-reduced-motion:reduce){button{transition:none}}
+/* custom background: bg.jpg, dimmed so text stays readable */
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(color-mix(in srgb,var(--sky) 55%,transparent),color-mix(in srgb,var(--sky) 55%,transparent)),url(bg.jpg) center/cover no-repeat}
+body::before{pointer-events:none}
+html{background:var(--sky)}
+body{background:transparent}
 </style>
 </head>
 <body>
