@@ -230,7 +230,7 @@ $('boss').onclick = async () => {
 };
 
 /* wall: posts are saved to posts/ in your repo by the worker */
-const WORKER = 'PASTE_WORKER_URL';
+const WORKER = 'https://monkeys.shadow-player-10009.workers.dev';
 const canvas = $('board'), pen = canvas.getContext('2d');
 let mode = 'draw', color = '#c92a3c', line = null, marks = [];
 function paint(m){
