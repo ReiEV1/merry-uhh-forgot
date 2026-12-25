@@ -1,0 +1,38 @@
+[
+ {
+  "id": 1,
+  "name": "chip muncher",
+  "img": "pics/1.jpg",
+  "about": "ate an i9 and said it needed salt"
+ },
+ {
+  "id": 2,
+  "name": "miss unbothered",
+  "img": "pics/2.jpg",
+  "about": "zero thoughts one suspicious bottle"
+ },
+ {
+  "id": 3,
+  "name": "asa",
+  "img": "pics/3.jpg",
+  "about": "judging ur fit thru them big specs"
+ },
+ {
+  "id": 4,
+  "name": "mystery elf",
+  "img": "",
+  "about": "santa lost the paperwork"
+ },
+ {
+  "id": 5,
+  "name": "who dis",
+  "img": "",
+  "about": "this spot is empty go be famous"
+ },
+ {
+  "id": 6,
+  "name": "new kid",
+  "img": "",
+  "about": "still loading pls be nice"
+ }
+]
